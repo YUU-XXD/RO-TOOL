@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.spec
+config.json
+buy_template.png
+back_template.png
+debug.log
